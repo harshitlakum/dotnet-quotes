@@ -1,4 +1,4 @@
-Here’s a **solid `README.md`** for your Quotes API—drop it in the repo root:
+
 # Quotes API — .NET 9 Minimal API  
 [![CI](https://github.com/harshitlakum/dotnet-quotes/actions/workflows/ci.yml/badge.svg)](https://github.com/harshitlakum/dotnet-quotes/actions)
 ![.NET](https://img.shields.io/badge/.NET-9.0-512BD4)
